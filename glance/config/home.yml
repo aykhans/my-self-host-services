@@ -58,6 +58,8 @@
                     title: antonz.org
                   - url: https://ganigeorgiev.com/meta/pocketbase/pocketbase/releases.atom
                     title: PocketBase releases
+                  - url: https://andrewkelley.me/rss.xml
+                    title: andrewkelley.me
 
       - size: small
         widgets:
